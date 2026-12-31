@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>אין חיבור</title>
+<style>
+  html,body{height:100%;margin:0;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    background:#1580C0;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center}
+  .box{padding:28px;max-width:360px}
+  .ic{font-size:64px;line-height:1;margin-bottom:12px}
+  h1{font-size:22px;margin:0 0 8px}
+  p{font-size:15px;opacity:.9;margin:0 0 20px;line-height:1.5}
+  button{background:#5EA62F;color:#fff;border:0;border-radius:12px;padding:12px 28px;font-size:16px;font-weight:600}
+  button:active{opacity:.85}
+</style>
+</head>
+<body>
+  <div class="box">
+    <div class="ic">&#128246;</div>
+    <h1>אין חיבור לאינטרנט</h1>
+    <p>מרכז הניהול צריך חיבור כדי להסתנכרן. בדוק את החיבור ונסה שוב.</p>
+    <button onclick="if(window.Android&&Android.retry){Android.retry()}else{location.reload()}">נסה שוב</button>
+  </div>
+</body>
+</html>
